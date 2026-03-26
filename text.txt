@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>KyNoX Community | الموقع الرسمي</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #1a1a1a; color: white; text-align: center; }
+        .container { padding: 50px; }
+        .card-container { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 30px; }
+        .card { background: #2c2c2c; padding: 20px; border-radius: 15px; width: 250px; transition: 0.3s; border-bottom: 5px solid #7289da; }
+        .card:hover { transform: translateY(-10px); background: #3d3d3d; }
+        .btn { display: inline-block; padding: 10px 20px; background: #7289da; color: white; text-decoration: none; border-radius: 5px; margin-top: 15px; }
+        h1 { color: #ffffff; }
+        .status { color: #43b581; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>مرحباً بكم في مجتمع KyNoX 🏠</h1>
+    <p>بوابتكم لأفضل تجربة في عالم الـ Roleplay و الماينكرافت</p>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>GTA V RP 🚗</h3>
+            <p>سيرفر واقعية كاملة</p>
+            <p class="status">الحالة: متصل</p>
+            <a href="#" class="btn">تقديم Whitelist</a>
+        </div>
+
+        <div class="card">
+            <h3>Minecraft ⛏️</h3>
+            <p>سيرفر Survival & Creative</p>
+            <p>IP: play.kynox.com</p>
+            <a href="#" class="btn">دخول السيرفر</a>
+        </div>
+
+        <div class="card" style="border-bottom-color: #5865F2;">
+            <h3>Discord 💬</h3>
+            <p>انضم لـ 66 عضواً الآن</p>
+            <a href="https://discord.gg/yourlink" class="btn">انضم إلينا</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
